@@ -1,4 +1,4 @@
-# Spandex
+# Spandex (Span DSL Extensions)
 
 A Kotlin DSL for OpenTelemetry tracing.
 
